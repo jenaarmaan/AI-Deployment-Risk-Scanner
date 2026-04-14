@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+
+:root {
+    --primary: #00d4ff;
+    --background: #0e1117;
+    --card-bg: rgba(255, 255, 255, 0.03);
+    --success: #00cc66;
+    --warning: #ffa500;
+    --danger: #ff4b4b;
+}
+
+.stApp {
+    font-family: 'Inter', sans-serif !important;
+}
+
+/* Glassmorphism Effect */
+.stMetric {
+    background: var(--card-bg) !important;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 12px !important;
+}
+
+/* Custom Checkbox Styling */
+.stCheckbox {
+    background: var(--card-bg);
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    border: 1px solid rgba(0, 212, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.stCheckbox:hover {
+    border: 1px solid var(--primary);
+    transform: translateX(5px);
+}
+
+/* Tab Headers */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 10px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    background-color: var(--card-bg);
+    border-radius: 4px 4px 0px 0px;
+    padding: 10px 20px;
+}
+
+.stTabs [aria-selected="true"] {
+    background-color: rgba(0, 212, 255, 0.1) !important;
+    border-bottom: 2px solid var(--primary) !important;
+}
+
+/* Metrics Value */
+[data-testid="stMetricValue"] {
+    color: var(--primary) !important;
+}
